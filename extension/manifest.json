@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "e-Broker – nový vzhled (neoficiální)",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "description": "Neoficiální moderní rozhraní pro Fio e-Broker. Jen čte zobrazenou stránku; formuláře pokynů zůstávají na Fio a samo nic neodesílá.",
   "content_scripts": [
     {

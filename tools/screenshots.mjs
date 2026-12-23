@@ -83,7 +83,12 @@ try {
   for (const theme of ['dark', 'light']) {
     console.log(theme === 'dark' ? 'tmavý režim' : 'světlý režim');
     await open('test/pokyn-ok.html', { app: false, wait: 0 });
-    await js(`localStorage.setItem('ebx-theme', '${theme}'); localStorage.setItem('ebx-heat', 'day'); sessionStorage.clear()`);
+    await js(`localStorage.setItem('ebx-theme', '${theme}'); localStorage.setItem('ebx-heat', 'day'); localStorage.removeItem('ebx-notice'); sessionStorage.clear()`);
+
+    // první spuštění: úvodní upozornění, pak ho potvrdit
+    await open('test/stav.html');
+    await shot(`upozorneni-${theme}.png`);
+    await js(`${ROOT_JS}.querySelector('.fr .btn.pri').click()`);
 
     // Výkonnost jako první: Přehled z ní bere zisk, výnos a změny za období
     await open('test/vyvoj.html', { wait: 1500 });

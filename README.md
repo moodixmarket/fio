@@ -25,8 +25,8 @@
 </p>
 
 > [!IMPORTANT]
-> Projekt není spojený s Fio bankou a není jí schválený. Je to raná verze vyzkoušená na jednom účtu.
-> Používáte ji na vlastní odpovědnost. Tlačítko **Původní** vlevo dole kdykoli vrátí původní vzhled e-Brokeru.
+> **Experimentální verze.** Projekt není spojený s Fio bankou a není jí schválený. Za správnost zobrazených údajů ani za škody vzniklé používáním neručíme; používáte ho na vlastní odpovědnost.
+> Na zkoušení použijte [demo účet e-Brokeru](https://www.fio.cz/akcie-investice/e-broker/demo-e-broker). Tlačítko **Původní** vlevo dole kdykoli vrátí původní vzhled.
 
 ## Jak to vypadá
 
@@ -42,6 +42,13 @@ Snímky jsou ze zkušebních stránek se smyšlenými daty. Zobrazí se ve svět
 | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/detail-dark.png"><img src="docs/screenshots/detail-light.png" alt="Detail titulu s grafem kurzu a klíčovými údaji"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/vykonnost-dark.png"><img src="docs/screenshots/vykonnost-light.png" alt="Výkonnost: zisk, změna za období a graf vývoje portfolia"></picture> |
 | **Pokyn v panelu** | **Peníze** |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/pokyn-dark.png"><img src="docs/screenshots/pokyn-light.png" alt="Formulář pokynu Fio ve vysouvacím panelu"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/penize-dark.png"><img src="docs/screenshots/penize-light.png" alt="Peníze: zůstatky podle měn a kurzy"></picture> |
+
+Při prvním spuštění rozšíření upozorní, že jde o experimentální verzi:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/upozorneni-dark.png">
+  <img src="docs/screenshots/upozorneni-light.png" alt="Úvodní upozornění: experimentální verze, bez záruky, na zkoušení použijte demo účet">
+</picture>
 
 ## Co umí
 
@@ -63,7 +70,7 @@ Rozšíření není v Internetovém obchodě Chrome, instaluje se ručně. Potř
 1. Stáhněte **[fio-ebroker-novy-vzhled.zip](https://github.com/moodixmarket/fio/releases/latest/download/fio-ebroker-novy-vzhled.zip)** a rozbalte ho. Vznikne složka `fio-ebroker-novy-vzhled`.
 2. V Chromu otevřete `chrome://extensions` a vpravo nahoře zapněte **Režim pro vývojáře**.
 3. Klikněte na **Načíst rozbalené** a vyberte rozbalenou složku.
-4. Přihlaste se do e-Brokeru jako obvykle.
+4. Přihlaste se do e-Brokeru, nejlépe nejdřív do [demo účtu](https://www.fio.cz/akcie-investice/e-broker/demo-e-broker). Při prvním spuštění rozšíření ukáže upozornění, které je potřeba potvrdit.
 
 Složku po instalaci nemažte ani nepřesouvejte, Chrome z ní rozšíření načítá.
 

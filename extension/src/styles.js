@@ -238,6 +238,17 @@ td a.t:hover{color:var(--brand)}
 .dh .px b{font:900 34px/1 var(--sans);letter-spacing:-.03em}
 .dh .btn{height:44px;padding:0 22px}
 
+.fr{position:absolute;inset:0;z-index:80;display:grid;place-items:center;padding:20px;background:rgba(3,8,15,.62);backdrop-filter:blur(6px);overflow:auto}
+.fr-p{width:min(540px,100%);background:var(--panel);border:1px solid var(--line-2);border-radius:18px;padding:26px 28px 22px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.fr h2{font:850 26px/1.1 var(--sans);letter-spacing:-.025em;margin:14px 0 6px}
+.fr ul{list-style:none;padding:0;margin:0}
+.fr li{padding:13px 0;border-top:1px solid var(--line);font-size:13.5px;line-height:1.5;color:var(--muted)}
+.fr li:first-child{border-top:0}
+.fr li b{color:var(--text);font-weight:750}
+.fr .link{font-size:inherit}
+.fr-a{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.fr-a .btn{height:40px;padding:0 18px;font-size:13.5px}
+.fr-n{font:500 11px/1.5 var(--mono);color:var(--dim);margin-top:14px}
 .ly{position:absolute;inset:0;z-index:60;display:flex;justify-content:flex-end;background:rgba(3,8,15,.55);backdrop-filter:blur(3px);font:400 13px/1.45 var(--sans);color:var(--text)}
 .ly.hide{display:none}
 .ly-p{position:relative;width:min(520px,100%);height:100%;display:flex;flex-direction:column;background:var(--panel);border-left:1px solid var(--line-2);box-shadow:-24px 0 70px rgba(0,0,0,.38);animation:lys .24s cubic-bezier(.2,.8,.2,1)}

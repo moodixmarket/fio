@@ -1,5 +1,10 @@
 # Změny
 
+## 0.8.1
+
+- Při prvním spuštění se ukáže upozornění: experimentální verze, bez záruky, na zkoušení použijte demo účet. Zmizí po potvrzení.
+- Mapa rozložení na Přehledu vyplní celou výšku panelu.
+
 ## 0.8.0
 
 První veřejná verze.

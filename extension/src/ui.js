@@ -58,7 +58,8 @@ var EBX = (typeof EBX !== 'undefined' && EBX) || {};
     return null;
   }
   var layer = null;
-  EBX.busy = function () { return !!layer; };
+  var notice = null;                                   // úvodní upozornění při prvním spuštění
+  EBX.busy = function () { return !!layer || !!notice; };
   // Obnovení stránky se zachováním místa, kam bylo odrolováno.
   EBX.reload = function () {
     try {
@@ -649,9 +650,32 @@ var EBX = (typeof EBX !== 'undefined' && EBX) || {};
     var head = page.type === 'detail' ? (filters ? h('div', { class: 'vh' }, h('div', { class: 'act' }, filters)) : null)
       : h('div', { class: 'vh' }, h('div', null, h('div', { class: 'crumb' }, page.title), h('h1', null, TITLES[page.type] || page.title)), h('div', { class: 'act' }, filters));
 
-    return h('div', { class: 'app' }, rail, h('div', { class: 'main' }, top,
+    var app = h('div', { class: 'app' }, rail, h('div', { class: 'main' }, top,
       h('main', { class: 'view' }, head, body, page.notes.map(function (n) { return h('p', { class: 'note' + (/Údaje uvedené/.test(n) ? ' w' : '') }, n); }))));
+    notice = null;
+    if (store('ebx-notice') !== '1') app.appendChild(firstRun(api));
+    return app;
   };
+
+  // Úvodní upozornění: ukáže se, dokud ho uživatel jednou nepotvrdí. Jde zavřít jen jedním ze dvou tlačítek.
+  function firstRun(api) {
+    var ok = h('button', { class: 'btn pri', type: 'button', onclick: function () { store('ebx-notice', '1'); notice.remove(); notice = null; } }, 'Rozumím, pokračovat');
+    notice = h('div', { class: 'fr', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'ebx-fr-t' },
+      h('div', { class: 'fr-p' },
+        h('span', { class: 'chip wr' }, 'Experimentální verze'),
+        h('h2', { id: 'ebx-fr-t' }, 'Než začnete'),
+        h('ul', null,
+          h('li', null, h('b', null, 'Tohle je experimentální rozšíření.'), ' Není od Fio banky a Fio ho neschválila. Může zobrazit údaj špatně nebo přestat fungovat, když Fio stránky změní.'),
+          h('li', null, h('b', null, 'Za nic neručíme.'), ' Ani za správnost zobrazených čísel, ani za škodu vzniklou používáním. Používáte ho na vlastní odpovědnost.'),
+          h('li', null, h('b', null, 'Na zkoušení použijte demo účet.'), ' Fio ho nabízí zdarma: ',
+            h('a', { class: 'link', href: 'https://www.fio.cz/akcie-investice/e-broker/demo-e-broker', target: '_blank', rel: 'noopener noreferrer' }, 'demo e-Broker'),
+            '. Na skutečném účtu si před odesláním pokynu vždy přečtěte potvrzení Fio.')),
+        h('div', { class: 'fr-a' }, ok,
+          h('button', { class: 'btn sec', type: 'button', onclick: function () { notice = null; api.turnOff(); } }, 'Zůstat u původního vzhledu')),
+        h('p', { class: 'fr-n' }, 'Původní vzhled jde kdykoli vrátit tlačítkem Původní vlevo dole.')));
+    setTimeout(function () { try { ok.focus(); } catch (e) {} }, 0);
+    return notice;
+  }
 
   EBX.h = h;
 })();
