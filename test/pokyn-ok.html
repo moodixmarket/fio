@@ -1,0 +1,17 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<!-- Smyšlená stránka po odeslání (vygenerováno test/make.js). Volá UpdateParentWindow() stejně jako skript e-order.js. -->
+<html><head><meta charset="utf-8"><title>e-Broker - demo123 - 12:03:21</title><script src="../extension/src/frame-main.js"></script><script src="../extension/src/frame.js"></script>
+<style>body{font-family:Verdana,Arial,sans-serif;font-size:12px;background:#fff;margin:10px}
+#obal1{width:460px;margin:0 auto;border:1px solid #999;box-shadow:3px 3px 6px #888;background:#fff}#obsah{padding:14px 24px}
+h1{font-size:24px;font-weight:normal;text-align:center}h1.nakup{color:#1a7a1a}h1.prodej{color:#c00}h2{font-size:18px;color:#000080;text-align:center}
+label{display:block;font-weight:bold;color:#000080}input[type=text],select{background:#eef6ff;border:1px solid #9cc7e6;font-size:13px}
+table.tlacitka{width:100%}table.tlacitka td{text-align:center}#buttonValidate{background:#cfe3f5;font-weight:bold}.storno{background:#f5cfcf;font-weight:bold}</style>
+<script>function UpdateParentWindow(){ var parent_href = window.opener.location.href; if (parent_href.indexOf("portfolio.cgi") > -1 || parent_href.indexOf(".html") > -1) window.opener.location.reload(true); }</script></head>
+<body onload="UpdateParentWindow()">
+<div id="obal1"><div id="obal2"><div id="obsah">
+ <h1 class="nakup">Nákup CP</h1><h2>ČEZ</h2>
+ <p style="color: #000080"><b>Zkušební stránka:</b> pokyn nebyl nikam odeslán.</p>
+ <p style="color: red">Takto vypadá chybová hláška v původní červené barvě.</p>
+ <table class="tlacitka"><tbody><tr><td><input type="button" value="Zavřít" onclick="window.close();"></td></tr></tbody></table>
+</div></div></div>
+</body></html>

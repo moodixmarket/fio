@@ -1,0 +1,21 @@
+name: Kontrola
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Skripty rozšíření jdou načíst
+        run: |
+          for f in extension/src/*.js; do node -e "new Function(require('fs').readFileSync('$f','utf8'))"; done
+          node -e "JSON.parse(require('fs').readFileSync('extension/manifest.json','utf8'))"
+      - name: Čtení grafů z obrázku
+        run: node test/check-chart.js

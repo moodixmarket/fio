@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "e-Broker – nový vzhled (neoficiální)",
+  "version": "0.8.0",
+  "description": "Neoficiální moderní rozhraní pro Fio e-Broker. Jen čte zobrazenou stránku; formuláře pokynů zůstávají na Fio a samo nic neodesílá.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://ebroker.fio.cz/*"
+      ],
+      "js": [
+        "src/early.js"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "matches": [
+        "https://ebroker.fio.cz/*"
+      ],
+      "js": [
+        "src/styles.js",
+        "src/parse.js",
+        "src/chart.js",
+        "src/ui.js",
+        "src/app.js"
+      ],
+      "run_at": "document_end"
+    },
+    {
+      "matches": [
+        "https://ebroker.fio.cz/*"
+      ],
+      "js": [
+        "src/frame-main.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://ebroker.fio.cz/*"
+      ],
+      "js": [
+        "src/frame.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ],
+  "minimum_chrome_version": "111"
+}

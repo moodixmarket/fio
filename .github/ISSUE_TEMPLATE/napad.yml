@@ -1,0 +1,20 @@
+name: Nápad na vylepšení
+description: Chybí vám něco nebo by něco šlo udělat lépe.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues jsou veřejné.** Ve snímcích obrazovky začerněte číslo účtu, jméno a částky, které nechcete zveřejnit.
+  - type: textarea
+    id: co
+    attributes:
+      label: Co by se mělo změnit
+      description: Popište, co chcete v e-Brokeru udělat a co vám v tom teď brání.
+    validations:
+      required: true
+  - type: textarea
+    id: kde
+    attributes:
+      label: Kde v aplikaci
+      description: Stránka nebo panel, kterého se nápad týká.

@@ -1,0 +1,57 @@
+name: Nahlásit chybu
+description: Něco se zobrazuje špatně, nefunguje nebo se rozšíření chová jinak, než čekáte.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Díky za hlášení. **Issues jsou veřejné.** Než přiložíte snímek obrazovky, začerněte v něm číslo účtu, jméno a částky, které nechcete zveřejnit.
+        Když rozšíření překáží, tlačítko **Původní** vlevo dole vrátí původní vzhled e-Brokeru.
+  - type: textarea
+    id: co
+    attributes:
+      label: Co se stalo
+      description: Co jste dělali, co jste čekali a co se stalo místo toho.
+    validations:
+      required: true
+  - type: dropdown
+    id: stranka
+    attributes:
+      label: Na které stránce
+      options:
+        - Přehled (Portfolio / Stav)
+        - Detail titulu (Portfolio / Investice)
+        - Výkonnost (Portfolio / Vývoj)
+        - Pokyny
+        - Obchody
+        - Peníze
+        - Panel s pokynem (Nákup, Prodej, Vklad, Výběr, převody)
+        - Jiná
+    validations:
+      required: true
+  - type: input
+    id: verze
+    attributes:
+      label: Verze rozšíření
+      description: Najdete ji na stránce chrome://extensions u položky „e-Broker – nový vzhled“.
+      placeholder: např. 0.8.0
+    validations:
+      required: true
+  - type: input
+    id: prohlizec
+    attributes:
+      label: Prohlížeč a systém
+      placeholder: např. Chrome 131, macOS 15
+  - type: textarea
+    id: konzole
+    attributes:
+      label: Hlášky z konzole (nepovinné)
+      description: Klávesa F12 → záložka Console. Hodí se hlavně řádky začínající „[e-Broker nový vzhled]“, například „Graf zůstává jako obrázek: …“.
+      render: text
+  - type: checkboxes
+    id: soukromi
+    attributes:
+      label: Soukromí
+      options:
+        - label: V textu ani ve snímcích není číslo účtu ani jiný údaj, který nechci zveřejnit.
+          required: true

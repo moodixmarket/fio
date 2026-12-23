@@ -1,0 +1,70 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<!-- Zkušební stránka (vygenerováno test/make.js): struktura jako e-Broker, data smyšlená. -->
+<html data-ebx-test>
+<head><meta charset="utf-8"><title>Pokyny - demo123 - 12:03:20</title>
+<script>function okno(){} function refresh(){} var refreshTimeout=60; function updateRefreshInterval(){} function doRefresh(){} function showLimit(){}</script></head>
+<body onload="">
+<div id="all">
+<div id="menu">
+ <table class="top-menu"><tbody><tr>
+  
+  <td class="top-menu-item index">
+   <div class="clear"><p class="f-left"> ČR <img src="pict/new-up.gif" alt="up"> </p><p class="f-right">2 611,06</p></div>
+   <div class="clear male"><p class="f-left">11:54</p><p class="f-right">0,27%</p></div>
+  </td>
+  <td class="top-menu-item index">
+   <div class="clear"><p class="f-left" style="text-decoration:line-through;"> USA <img src="pict/new-eq.gif" alt="eq"> </p><p class="f-right">49 781,23</p></div>
+   <div class="clear male"><p class="f-left">22:10</p><p class="f-right">0,00%</p></div>
+  </td>
+  <td class="top-menu-item index">
+   <div class="clear"><p class="f-left" style="text-decoration:line-through;"> SRN <img src="pict/new-up.gif" alt="up"> </p><p class="f-right">26 283,29</p></div>
+   <div class="clear male"><p class="f-left">11:55</p><p class="f-right">1,32%</p></div>
+  </td>
+  <td class="top-menu-item index">
+   <div class="clear"><p class="f-left" style="text-decoration:line-through;"> PLN <img src="pict/new-down.gif" alt="down"> </p><p class="f-right">4 076,05</p></div>
+   <div class="clear male"><p class="f-left">22.12.26</p><p class="f-right">-0,41%</p></div>
+  </td>
+  <td class="top-menu-item-selected index"><div class="clear"><p class="f-left"> Všechny </p></div></td>
+  <td class="top-menu-item"><div class="clear"><a href="e-gsetting.cgi?script_name=e-pokyny.cgi">Globální&nbsp;nastavení</a></div><div class="clear"><a href="e-smlouvy.cgi">Smlouvy a služby</a></div></td>
+  <td class="top-menu-item"><div class="clear"><a href="e-zpravy.cgi" class="new-message">Moje zprávy (3)</a></div><div class="clear"><a href="e-vypisy.cgi" onclick="okno(800, 600, 'vypisy' )" target="vypisy">Výpisy</a></div></td>
+  <td class="top-menu-item"><div class="clear"><a href="e-logout.cgi?lng=1&amp;skin=blue">Odhlášení</a></div><div class="clear"><a href="http://www.fio.cz/akcie-investice/e-broker/pruvodce-e-broker" onclick="okno(800, 600, 'firststep' )" target="firststep">Průvodce</a></div></td>
+ </tr></tbody></table>
+ <hr class="textove">
+ <div id="main-menu">
+  <div class="menu-item-selected" style="position: relative"><div><a href="e-pokyny.cgi" title=""><img src="pict/ebrmenu-pokyny.gif" alt="">&nbsp;Pokyny</a></div></div>
+  <div class="menu-item" style="position: relative"><div><a href="e-obchody.cgi" title=""><img src="pict/ebrmenu-obchody.gif" alt="">&nbsp;Obchody</a></div></div>
+  <div class="menu-item" style="position: relative"><div><a href="e-penize.cgi" title=""><img src="pict/ebrmenu-penize.gif" alt="">&nbsp;Peníze</a></div></div>
+  <div class="menu-item" style="position: relative"><div><a href="e-portfolio.cgi" title=""><img src="pict/ebrmenu-pokyny.gif" alt="">&nbsp;Portfolio</a></div>
+   <div id="a4" style="display: none;" class="popup"><p><a href="e-portfolio.cgi?menu=0" class="smt">&nbsp;Stav&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=1" class="smt">&nbsp;Investice&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=2" class="smt">&nbsp;Vývoj&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=3" class="smt">&nbsp;BCPPX - Prime market&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=4" class="smt">&nbsp;RMS - Easy Click&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=5" class="smt">&nbsp;Podílové fondy&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=6" class="smt">&nbsp;Dluhopisy Fio&nbsp;&nbsp;</a></p></div>
+  </div>
+  <div class="menu-item" style="position: relative"><div><a href="e-ipos.cgi" title=""><img src="pict/ebrmenu-ipo.gif" alt="">&nbsp;Úpisy</a></div></div>
+ </div>
+ <div id="sub-menu"></div>
+</div>
+<div id="main">
+ <div id="main-left"><div id="main-left-in" class="left">
+  <p class="lang-switch"><a style="color:red;font-weight: bold;" href="e-smlouvy.cgi">Nový účet DIP</a></p><br>
+  <p class="lang-switch"><a href="?lng=1">cz</a> <a href="?lng=2">en</a> <a href="?lng=3">sk</a></p><p>&nbsp;</p>
+  <form method="get" action="e-portfolio.cgi"><input type="hidden" name="from_jdi_na" value="1"><input type="hidden" name="menu" value="1"><span>Jdi na CP</span><br>
+   <input type="text" name="jdi_na_cenina" size="10"><input type="hidden" name="jdi_na_mode" size="10" value=""><input type="submit" class="button marg-bottom" value="Zobraz"><br></form>
+  <form><input type="hidden" name="search_all" value="1"><span>Najdi CP</span><br><input type="text" id="Find_Ticker" name="Find_Ticker" size="10" value=""><input type="submit" value="Zobraz" class="button marg-bottom" onclick="return false;"><br></form>
+  <form method="get" action="e-pokyny.cgi"><br><span>Platný od</span><br><input type="text" name="pokyny_DAT_od" size="11" value=""><br><span>Platný do</span><br><input type="text" name="pokyny_DAT_do" size="11" value=""><br><span>CP</span><br><input type="text" name="TICKER1_OP" size="11" value=""><br><span>Trh</span><br><select name="ID_trh"><option value="" selected="selected">--</option><option value="1">BCPPX</option><option value="2">RMS</option></select><br><input type="submit" value="Zobraz" class="button marg-bottom"><br></form>
+  <p id="portf_list"><span style="margin-bottom: 2px;"><b>Portfolio:</b></span><br>
+   <img src="pict/arrow_small.gif" width="4" height="5" alt="">&nbsp;<a href="?ID_klient_ucet=1000000000">základní OÚ: 1000000000</a><br>
+   <a href="?ID_klient_ucet=20001">DAX</a><br><a href="?ID_klient_ucet=20002">Nasdaq 100</a><br></p><p>&nbsp;</p>
+ </div></div>
+ <div id="main-right"><div id="main-right-in"><table class="table-in-right"><tbody><tr><td colspan="2" class="td-in-help"><div class="f-left">Trh: Všechny | Pokyny - demo123</div></td></tr>
+ <tr><td class="td-in-right">
+  <div id="footer-left">Kurzy a objemy BCPPX jsou zpožděny o 15 minut</div>
+  <br><table id="pokyny_full_table" class="data_table"><tbody><tr class="title_row"><th colspan="12"> Pokyny: základní OÚ: 1000000000 (23.11.2026 - 23.12.2026) </th></tr>
+  <tr class="col_row"><th>&nbsp;</th><th>Symbol</th><th>Směr</th><th>Detail</th><th>Cena</th><th>Množství</th><th>Uspokojeno</th><th>Platný od</th><th>Platný do</th><th>Stav pokynu</th><th>Pokyn ID</th><th>Datum podání</th></tr></tbody></table>
+ </td></tr></tbody></table></div></div>
+</div>
+</div>
+<script src="../extension/src/styles.js"></script>
+<script src="../extension/src/parse.js"></script>
+<script src="../extension/src/chart.js"></script>
+<script src="../extension/src/ui.js"></script>
+<script src="../extension/src/app.js"></script>
+</body>
+</html>

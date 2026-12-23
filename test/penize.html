@@ -1,0 +1,91 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<!-- Zkušební stránka (vygenerováno test/make.js): struktura jako e-Broker, data smyšlená. -->
+<html data-ebx-test>
+<head><meta charset="utf-8"><title>Peníze - demo123 - 12:03:20</title>
+<script>function okno(){} function refresh(){} var refreshTimeout=60; function updateRefreshInterval(){} function doRefresh(){} function showLimit(){}</script></head>
+<body onload="">
+<div id="all">
+<div id="menu">
+ <table class="top-menu"><tbody><tr>
+  
+  <td class="top-menu-item index">
+   <div class="clear"><p class="f-left"> ČR <img src="pict/new-up.gif" alt="up"> </p><p class="f-right">2 611,06</p></div>
+   <div class="clear male"><p class="f-left">11:54</p><p class="f-right">0,27%</p></div>
+  </td>
+  <td class="top-menu-item index">
+   <div class="clear"><p class="f-left" style="text-decoration:line-through;"> USA <img src="pict/new-eq.gif" alt="eq"> </p><p class="f-right">49 781,23</p></div>
+   <div class="clear male"><p class="f-left">22:10</p><p class="f-right">0,00%</p></div>
+  </td>
+  <td class="top-menu-item index">
+   <div class="clear"><p class="f-left" style="text-decoration:line-through;"> SRN <img src="pict/new-up.gif" alt="up"> </p><p class="f-right">26 283,29</p></div>
+   <div class="clear male"><p class="f-left">11:55</p><p class="f-right">1,32%</p></div>
+  </td>
+  <td class="top-menu-item index">
+   <div class="clear"><p class="f-left" style="text-decoration:line-through;"> PLN <img src="pict/new-down.gif" alt="down"> </p><p class="f-right">4 076,05</p></div>
+   <div class="clear male"><p class="f-left">22.12.26</p><p class="f-right">-0,41%</p></div>
+  </td>
+  <td class="top-menu-item-selected index"><div class="clear"><p class="f-left"> Všechny </p></div></td>
+  <td class="top-menu-item"><div class="clear"><a href="e-gsetting.cgi?script_name=e-penize.cgi">Globální&nbsp;nastavení</a></div><div class="clear"><a href="e-smlouvy.cgi">Smlouvy a služby</a></div></td>
+  <td class="top-menu-item"><div class="clear"><a href="e-zpravy.cgi" class="new-message">Moje zprávy (3)</a></div><div class="clear"><a href="e-vypisy.cgi" onclick="okno(800, 600, 'vypisy' )" target="vypisy">Výpisy</a></div></td>
+  <td class="top-menu-item"><div class="clear"><a href="e-logout.cgi?lng=1&amp;skin=blue">Odhlášení</a></div><div class="clear"><a href="http://www.fio.cz/akcie-investice/e-broker/pruvodce-e-broker" onclick="okno(800, 600, 'firststep' )" target="firststep">Průvodce</a></div></td>
+ </tr></tbody></table>
+ <hr class="textove">
+ <div id="main-menu">
+  <div class="menu-item" style="position: relative"><div><a href="e-pokyny.cgi" title=""><img src="pict/ebrmenu-pokyny.gif" alt="">&nbsp;Pokyny</a></div></div>
+  <div class="menu-item" style="position: relative"><div><a href="e-obchody.cgi" title=""><img src="pict/ebrmenu-obchody.gif" alt="">&nbsp;Obchody</a></div></div>
+  <div class="menu-item-selected" style="position: relative"><div><a href="e-penize.cgi" title=""><img src="pict/ebrmenu-penize.gif" alt="">&nbsp;Peníze</a></div></div>
+  <div class="menu-item" style="position: relative"><div><a href="e-portfolio.cgi" title=""><img src="pict/ebrmenu-pokyny.gif" alt="">&nbsp;Portfolio</a></div>
+   <div id="a4" style="display: none;" class="popup"><p><a href="e-portfolio.cgi?menu=0" class="smt">&nbsp;Stav&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=1" class="smt">&nbsp;Investice&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=2" class="smt">&nbsp;Vývoj&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=3" class="smt">&nbsp;BCPPX - Prime market&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=4" class="smt">&nbsp;RMS - Easy Click&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=5" class="smt">&nbsp;Podílové fondy&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=6" class="smt">&nbsp;Dluhopisy Fio&nbsp;&nbsp;</a></p></div>
+  </div>
+  <div class="menu-item" style="position: relative"><div><a href="e-ipos.cgi" title=""><img src="pict/ebrmenu-ipo.gif" alt="">&nbsp;Úpisy</a></div></div>
+ </div>
+ <div id="sub-menu"></div>
+</div>
+<div id="main">
+ <div id="main-left"><div id="main-left-in" class="left">
+  <p class="lang-switch"><a style="color:red;font-weight: bold;" href="e-smlouvy.cgi">Nový účet DIP</a></p><br>
+  <p class="lang-switch"><a href="?lng=1">cz</a> <a href="?lng=2">en</a> <a href="?lng=3">sk</a></p><p>&nbsp;</p>
+  <form method="get" action="e-portfolio.cgi"><input type="hidden" name="from_jdi_na" value="1"><input type="hidden" name="menu" value="1"><span>Jdi na CP</span><br>
+   <input type="text" name="jdi_na_cenina" size="10"><input type="hidden" name="jdi_na_mode" size="10" value=""><input type="submit" class="button marg-bottom" value="Zobraz"><br></form>
+  <form><input type="hidden" name="search_all" value="1"><span>Najdi CP</span><br><input type="text" id="Find_Ticker" name="Find_Ticker" size="10" value=""><input type="submit" value="Zobraz" class="button marg-bottom" onclick="return false;"><br></form>
+  
+  <p id="portf_list"><span style="margin-bottom: 2px;"><b>Portfolio:</b></span><br>
+   <img src="pict/arrow_small.gif" width="4" height="5" alt="">&nbsp;<a href="?ID_klient_ucet=1000000000">základní OÚ: 1000000000</a><br>
+   <a href="?ID_klient_ucet=20001">DAX</a><br><a href="?ID_klient_ucet=20002">Nasdaq 100</a><br></p><p>&nbsp;</p>
+ </div></div>
+ <div id="main-right"><div id="main-right-in"><table class="table-in-right"><tbody><tr><td colspan="2" class="td-in-help"><div class="f-left">Trh: Všechny | Peníze - demo123</div></td></tr>
+ <tr><td class="td-in-right">
+  <div id="footer-left">Kurzy a objemy BCPPX jsou zpožděny o 15 minut</div>
+  <br>
+ <table id="penize_table" class="data_table"><tbody>
+  <tr class="title_row"><th colspan="9"> Přehled - základní OÚ: 1000000000 <div style="float: right;"><a href="e-penize.cgi?export=1"><img border="0" src="pict/export.gif" width="16" height="16" alt="export"></a></div></th></tr>
+  <tr class="col_row"><th></th><th></th><th>Měna</th><th>Celkem</th><th>Na cestě</th><th>V nákupech</th><th>V prodejích</th><th>Kupní síla</th><th>Peníze k výběru</th></tr>
+  <tr class="e"><td class=" c"><a href="e-pokyn_prevod_penez.cgi?menaSymbol=CZK&amp;klientId=1000000000" onclick="okno(650, 450, 'orders' )" target="orders"><img src="pict/bank_prevod.gif" width="13" height="12" alt="Bankovní převod"></a></td><td class=" c"><a href="e-pokyn_prevod_cm.cgi?menaSymbol=CZK&amp;klientId=1000000000" onclick="okno(650, 450, 'orders' )" target="orders"><img src="pict/bank_prevod_cm.gif" width="13" height="12" alt="Bankovní převod"></a></td><td class=" l sum">CZK</td><td class=" pos r">34 250,40</td><td class=" r">&nbsp;</td><td class=" r">&nbsp;</td><td class=" r">&nbsp;</td><td class=" pos r">34 250,40</td><td class=" pos r">34 250,40</td></tr>
+<tr class="o"><td class=" c"><a href="e-pokyn_prevod_penez.cgi?menaSymbol=EUR&amp;klientId=1000000000" onclick="okno(650, 450, 'orders' )" target="orders"><img src="pict/bank_prevod.gif" width="13" height="12" alt="Bankovní převod"></a></td><td class=" c"><a href="e-pokyn_prevod_cm.cgi?menaSymbol=EUR&amp;klientId=1000000000" onclick="okno(650, 450, 'orders' )" target="orders"><img src="pict/bank_prevod_cm.gif" width="13" height="12" alt="Bankovní převod"></a></td><td class=" l sum">EUR</td><td class=" pos r">310,00</td><td class=" r">&nbsp;</td><td class=" r">&nbsp;</td><td class=" r">&nbsp;</td><td class=" pos r">310,00</td><td class=" pos r">310,00</td></tr>
+<tr class="e"><td class=" c"><a href="e-pokyn_prevod_penez.cgi?menaSymbol=PLN&amp;klientId=1000000000" onclick="okno(650, 450, 'orders' )" target="orders"><img src="pict/bank_prevod.gif" width="13" height="12" alt="Bankovní převod"></a></td><td class=" c"><a href="e-pokyn_prevod_cm.cgi?menaSymbol=PLN&amp;klientId=1000000000" onclick="okno(650, 450, 'orders' )" target="orders"><img src="pict/bank_prevod_cm.gif" width="13" height="12" alt="Bankovní převod"></a></td><td class=" l sum">PLN</td><td class=" pos r">120,00</td><td class=" r">&nbsp;</td><td class=" r">&nbsp;</td><td class=" r">&nbsp;</td><td class=" pos r">120,00</td><td class=" pos r">120,00</td></tr>
+<tr class="o"><td class=" c"><a href="e-pokyn_prevod_penez.cgi?menaSymbol=USD&amp;klientId=1000000000" onclick="okno(650, 450, 'orders' )" target="orders"><img src="pict/bank_prevod.gif" width="13" height="12" alt="Bankovní převod"></a></td><td class=" c"><a href="e-pokyn_prevod_cm.cgi?menaSymbol=USD&amp;klientId=1000000000" onclick="okno(650, 450, 'orders' )" target="orders"><img src="pict/bank_prevod_cm.gif" width="13" height="12" alt="Bankovní převod"></a></td><td class=" l sum">USD</td><td class=" pos r">1 268,50</td><td class=" r">&nbsp;</td><td class=" pos r">662,50</td><td class=" r">&nbsp;</td><td class=" pos r">1 268,50</td><td class=" pos r">1 268,50</td></tr>
+ </tbody></table>
+ <table id="penize_ucty_table" class="data_table"><tbody><tr class="title_row"><th colspan="3"> Vaše účty </th></tr><tr class="col_row"><th>Popis</th><th>Měna</th><th>Zůstatek</th></tr>
+  <tr class="e"><td class=" l">Obchodní účet</td><td class=" c sum">CZK</td><td class=" pos r">34 250,40</td></tr>
+<tr class="o"><td class=" l">Obchodní účet</td><td class=" c sum">EUR</td><td class=" pos r">310,00</td></tr>
+<tr class="e"><td class=" l">Obchodní účet</td><td class=" c sum">PLN</td><td class=" pos r">120,00</td></tr>
+<tr class="o"><td class=" l">Obchodní účet</td><td class=" c sum">USD</td><td class=" pos r">1 268,50</td></tr></tbody></table>
+ <table id="penize_kurzy_men_table" class="data_table"><tbody>
+  <tr class="title_row"><th colspan="5"><div style="float: left;"> Konverze deviz <span style="font-weight: normal; padding-left: .6em;">12:03:18</span></div>
+   <div style="float: right; font-weight: normal; text-align: right;">Refresh: <select id="refreshInterval" onchange="updateRefreshInterval()"><option value="60">1 min</option><option value="30">30 s</option></select></div>
+   <script type="text/javascript">/* $('#refreshInterval').val(refreshTimeout); */</script></th></tr>
+  <tr><th colspan="3"></th><th colspan="2">Kurzy jsou pouze indikativní</th></tr>
+  <tr class="col_row"><th>Měnový pár</th><th>Nákup</th><th>Prodej</th><th>Nákup velkého objemu<br>(9:00 - 17:00)</th><th>Prodej velkého objemu<br>(9:00 - 17:00)</th></tr>
+  <tr class="e"><td class=" sum c">EUR/CZK</td><td class=" r">24,31250 <a href="e-pokyn_smenarna.cgi?mena1=EUR&amp;mena2=CZK&amp;kurzInverzni=1" onclick="okno(650, 450, 'orders' ); doRefresh();" target="orders"><img src="pict/prevod.gif" alt="Prevod"></a></td><td class=" r">24,54750 <a href="e-pokyn_smenarna.cgi?mena1=CZK&amp;mena2=EUR&amp;kurzInverzni=1" onclick="okno(650, 450, 'orders' ); doRefresh();" target="orders"><img src="pict/prevod.gif" alt="Prevod"></a></td><td class=" r">24,31250 <a href="e-pokyn_smenarna.cgi?mena1=EUR&amp;mena2=CZK&amp;kurzInverzni=1" onclick="okno(650, 450, 'orders' ); doRefresh();" target="orders"><img src="pict/prevod.gif" alt="Prevod"></a><span><img src="pict/detail.gif" width="13" height="12" onclick="showLimit(this)"></span><span class="limit" style="display:none;" onclick="$(this).hide()">Limit je 5 000,00 EUR / 125 000 CZK</span></td><td class=" r">24,54750 <a href="e-pokyn_smenarna.cgi?mena1=CZK&amp;mena2=EUR&amp;kurzInverzni=1" onclick="okno(650, 450, 'orders' ); doRefresh();" target="orders"><img src="pict/prevod.gif" alt="Prevod"></a><span><img src="pict/detail.gif" width="13" height="12" onclick="showLimit(this)"></span><span class="limit" style="display:none;" onclick="$(this).hide()">Limit je 5 000,00 EUR / 125 000 CZK</span></td></tr>
+  <tr class="o"><td class=" sum c">USD/CZK</td><td class=" r">22,74120 <a href="e-pokyn_smenarna.cgi?mena1=USD&amp;mena2=CZK&amp;kurzInverzni=1" onclick="okno(650, 450, 'orders' ); doRefresh();" target="orders"><img src="pict/prevod.gif" alt="Prevod"></a></td><td class=" r">22,96880 <a href="e-pokyn_smenarna.cgi?mena1=CZK&amp;mena2=USD&amp;kurzInverzni=1" onclick="okno(650, 450, 'orders' ); doRefresh();" target="orders"><img src="pict/prevod.gif" alt="Prevod"></a></td><td class=" r">22,74120 <a href="e-pokyn_smenarna.cgi?mena1=USD&amp;mena2=CZK&amp;kurzInverzni=1" onclick="okno(650, 450, 'orders' ); doRefresh();" target="orders"><img src="pict/prevod.gif" alt="Prevod"></a><span><img src="pict/detail.gif" width="13" height="12" onclick="showLimit(this)"></span><span class="limit" style="display:none;" onclick="$(this).hide()">Limit je 10 000 USD / 230 000 CZK</span></td><td class=" r">22,96880 <a href="e-pokyn_smenarna.cgi?mena1=CZK&amp;mena2=USD&amp;kurzInverzni=1" onclick="okno(650, 450, 'orders' ); doRefresh();" target="orders"><img src="pict/prevod.gif" alt="Prevod"></a><span><img src="pict/detail.gif" width="13" height="12" onclick="showLimit(this)"></span><span class="limit" style="display:none;" onclick="$(this).hide()">Limit je 10 000 USD / 230 000 CZK</span></td></tr>
+ </tbody></table>
+ </td></tr></tbody></table></div></div>
+</div>
+</div>
+<script src="../extension/src/styles.js"></script>
+<script src="../extension/src/parse.js"></script>
+<script src="../extension/src/chart.js"></script>
+<script src="../extension/src/ui.js"></script>
+<script src="../extension/src/app.js"></script>
+</body>
+</html>

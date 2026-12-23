@@ -1,0 +1,43 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<!-- Zkušební formulář pokynu (vygenerováno test/make.js): stavba jako okno Nákup CP na e-Brokeru, nic se nikam neodesílá. -->
+<html><head><meta charset="utf-8"><title>e-Broker - demo123 - 12:03:20</title><script src="../extension/src/frame-main.js"></script><script src="../extension/src/frame.js"></script>
+<style>body{font-family:Verdana,Arial,sans-serif;font-size:12px;background:#fff;margin:10px}
+#obal1{width:460px;margin:0 auto;border:1px solid #999;box-shadow:3px 3px 6px #888;background:#fff}#obsah{padding:14px 24px}
+h1{font-size:24px;font-weight:normal;text-align:center}h1.nakup{color:#1a7a1a}h1.prodej{color:#c00}h2{font-size:18px;color:#000080;text-align:center}
+label{display:block;font-weight:bold;color:#000080}input[type=text],select{background:#eef6ff;border:1px solid #9cc7e6;font-size:13px}
+table.tlacitka{width:100%}table.tlacitka td{text-align:center}#buttonValidate{background:#cfe3f5;font-weight:bold}.storno{background:#f5cfcf;font-weight:bold}</style>
+<script>var sell = /smer=-1/.test(location.search);
+function go(a){ if (a === 'CLEAR_FORM') { document.getElementById('form').reset(); return; } location.href = 'pokyn-ok.html'; }
+document.addEventListener('DOMContentLoaded', function(){ var h = document.querySelector('h1'); if (sell) { h.className = 'prodej'; h.textContent = 'Prodej CP'; } try { window.resizeTo(550, 700); } catch (e) {} });</script></head>
+<body onload="">
+<div id="obal1"><div id="obal2"><div id="obsah">
+ <style type="text/css"> .warning { color: red; font-weight: bold; border: 1px solid red; padding: .6em; margin: .6em 0; background-color: #ffcccc; } </style>
+ <div style="float: right"><div id="help"><a href="e-manual.cgi?skin=blue&amp;manual=form_pokyn.html.cs" onclick="return false" target="manual"><img src="pict/helpBig.gif" alt="Manuál"></a></div></div>
+ <div style="clear: both;"></div>
+ <form id="form" style="" action="pokyn-ok.html" method="get" onsubmit="return false">
+  <input id="smer" name="smer" type="hidden" value="1"><input id="ceninaId" name="ceninaId" type="hidden" value="1006"><input id="mena" name="mena" type="hidden" value="CZK">
+  <table class="fields"><tbody>
+   <tr><td colspan="3" class="first"><h1 class="nakup"> Nákup CP </h1><h2>ČEZ</h2></td></tr>
+   <tr><td colspan="3" class="first"> </td></tr>
+   <tr><td colspan="3"><label>Účty</label><select id="ucetId" name="ucetId"><option value="1" selected="selected">základní OÚ: 1000000000</option></select></td></tr>
+   <tr><td class="first"><label>Ticker</label> <span class="">BAACEZ</span>&nbsp;<input id="ceninaSymbol" name="ceninaSymbol" type="hidden" value="BAACEZ"></td><td class="pad">&nbsp;</td>
+    <td class="second"><label>Trh</label><select id="trh" name="trh"><option value="BCPPX">BCPPX</option></select></td></tr>
+   <tr><td class="first"><div><label style="display: inline">Množství</label></div><input id="pocet" name="pocet" type="text" value="" size="12" maxlength="12"></td><td class="pad">&nbsp;</td>
+    <td class="second"><span id="platnost"><label>Platnost Od - Do</label><input id="platnyOd" name="platnyOd" class="platnostOd" type="text" value="28.12.2026" size="12" maxlength="12"> &nbsp;<input id="platnyDo" name="platnyDo" class="platnostDo" type="text" value="28.12.2026" size="12" maxlength="12"></span></td></tr>
+   <tr class="bracketSel trhBcppx trhUsa trhXetra" style=""><td colspan="3"><input id="bracket" name="bracket" class="chckbox" type="checkbox" value="true"> <span class=""> Bracket </span></td></tr>
+   <tr class="bracket bracketNo" height="45" style=""><td class="first noPrice"><label> Cena (CZK) </label><input id="cena" name="cena" type="text" value="" size="12" maxlength="12"></td><td class="pad noPrice">&nbsp;</td>
+    <td class="second noPrice" id="objemProdejeBox" style="display: none;"><label> Objem prodeje</label><span id="objemProdeje"></span> CZK</td></tr>
+   <tr><td><div id="vyporadaniUcty" class="polozka"><label>Měna pro vypořádání</label><select id="menaId" name="menaId"><option value="2107">CZK</option><option value="3051">USD</option><option value="1">EUR</option></select></div></td><td class="pad">&nbsp;</td><td> </td><td class="polozka">&nbsp;</td></tr>
+   <tr><td colspan="3"><label>Vaše označení</label><input id="oznaceni" name="oznaceni" type="text" value="20261223 - 01 BAACEZ"></td></tr>
+   <tr class="zvlastnost trhBcppx"><td class="first"><label>Typ pokynu</label><select name="typPokynu"><option>--</option></select></td><td class="pad">&nbsp;</td><td class="second"><label>Zobrazované množství</label><input name="zobrazMnozstvi" type="text" value="" size="12"></td></tr>
+   <tr class="zvlastnost trhBcppx"><td class="first"><label>Příznak</label><select name="priznak"><option>--</option></select></td><td class="pad">&nbsp;</td><td class="second"><label>Fáze</label><select name="faze"><option>--</option></select></td></tr>
+   <tr class="zvlastnost trhBcpp"><td colspan="3"><a href="https://www.fio.cz/akcie-investice/internetove-obchodovani/inteligentni-pokyny" target="_blank">Inteligentní pokyny - popis</a></td></tr>
+   <tr><td colspan="3"></td></tr>
+   <tr><td colspan="3"><table class="tlacitka"><tbody><tr>
+    <td class="left"><input id="buttonValidate" type="submit" value="Odeslat" onclick="go('VALIDATE_DATA');return false;"></td>
+    <td><input type="button" value="Smazat" onclick="go('CLEAR_FORM');return false;"></td>
+    <td class="right"><input type="button" class="storno" value="Storno" onclick="window.close();"></td></tr></tbody></table></td></tr>
+  </tbody></table>
+ </form><span id="mark-finish"></span>
+</div></div></div>
+</body></html>

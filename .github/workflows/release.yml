@@ -1,0 +1,29 @@
+name: Vydání
+
+# Po odeslání značky vX.Y.Z zabalí složku extension a přiloží zip k vydání.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Značka musí odpovídat verzi v manifestu
+        run: |
+          v=$(node -p "require('./extension/manifest.json').version")
+          test "v$v" = "$GITHUB_REF_NAME" || { echo "Značka $GITHUB_REF_NAME neodpovídá verzi $v v manifestu"; exit 1; }
+      - name: Kontrola čtení grafů
+        run: node test/check-chart.js
+      - name: Zabalit
+        run: sh tools/pack.sh
+      - name: Přiložit zip k vydání
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --title "$GITHUB_REF_NAME" --generate-notes
+          gh release upload "$GITHUB_REF_NAME" dist/fio-ebroker-novy-vzhled.zip --clobber

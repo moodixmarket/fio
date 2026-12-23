@@ -1,0 +1,76 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<!-- Zkušební stránka (vygenerováno test/make.js): struktura jako e-Broker, data smyšlená. -->
+<html data-ebx-test>
+<head><meta charset="utf-8"><title>Obchody - demo123 - 12:03:20</title>
+<script>function okno(){} function refresh(){} var refreshTimeout=60; function updateRefreshInterval(){} function doRefresh(){} function showLimit(){}</script></head>
+<body onload="">
+<div id="all">
+<div id="menu">
+ <table class="top-menu"><tbody><tr>
+  
+  <td class="top-menu-item index">
+   <div class="clear"><p class="f-left"> ČR <img src="pict/new-up.gif" alt="up"> </p><p class="f-right">2 611,06</p></div>
+   <div class="clear male"><p class="f-left">11:54</p><p class="f-right">0,27%</p></div>
+  </td>
+  <td class="top-menu-item index">
+   <div class="clear"><p class="f-left" style="text-decoration:line-through;"> USA <img src="pict/new-eq.gif" alt="eq"> </p><p class="f-right">49 781,23</p></div>
+   <div class="clear male"><p class="f-left">22:10</p><p class="f-right">0,00%</p></div>
+  </td>
+  <td class="top-menu-item index">
+   <div class="clear"><p class="f-left" style="text-decoration:line-through;"> SRN <img src="pict/new-up.gif" alt="up"> </p><p class="f-right">26 283,29</p></div>
+   <div class="clear male"><p class="f-left">11:55</p><p class="f-right">1,32%</p></div>
+  </td>
+  <td class="top-menu-item index">
+   <div class="clear"><p class="f-left" style="text-decoration:line-through;"> PLN <img src="pict/new-down.gif" alt="down"> </p><p class="f-right">4 076,05</p></div>
+   <div class="clear male"><p class="f-left">22.12.26</p><p class="f-right">-0,41%</p></div>
+  </td>
+  <td class="top-menu-item-selected index"><div class="clear"><p class="f-left"> Všechny </p></div></td>
+  <td class="top-menu-item"><div class="clear"><a href="e-gsetting.cgi?script_name=e-obchody.cgi">Globální&nbsp;nastavení</a></div><div class="clear"><a href="e-smlouvy.cgi">Smlouvy a služby</a></div></td>
+  <td class="top-menu-item"><div class="clear"><a href="e-zpravy.cgi" class="new-message">Moje zprávy (3)</a></div><div class="clear"><a href="e-vypisy.cgi" onclick="okno(800, 600, 'vypisy' )" target="vypisy">Výpisy</a></div></td>
+  <td class="top-menu-item"><div class="clear"><a href="e-logout.cgi?lng=1&amp;skin=blue">Odhlášení</a></div><div class="clear"><a href="http://www.fio.cz/akcie-investice/e-broker/pruvodce-e-broker" onclick="okno(800, 600, 'firststep' )" target="firststep">Průvodce</a></div></td>
+ </tr></tbody></table>
+ <hr class="textove">
+ <div id="main-menu">
+  <div class="menu-item" style="position: relative"><div><a href="e-pokyny.cgi" title=""><img src="pict/ebrmenu-pokyny.gif" alt="">&nbsp;Pokyny</a></div></div>
+  <div class="menu-item-selected" style="position: relative"><div><a href="e-obchody.cgi" title=""><img src="pict/ebrmenu-obchody.gif" alt="">&nbsp;Obchody</a></div></div>
+  <div class="menu-item" style="position: relative"><div><a href="e-penize.cgi" title=""><img src="pict/ebrmenu-penize.gif" alt="">&nbsp;Peníze</a></div></div>
+  <div class="menu-item" style="position: relative"><div><a href="e-portfolio.cgi" title=""><img src="pict/ebrmenu-pokyny.gif" alt="">&nbsp;Portfolio</a></div>
+   <div id="a4" style="display: none;" class="popup"><p><a href="e-portfolio.cgi?menu=0" class="smt">&nbsp;Stav&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=1" class="smt">&nbsp;Investice&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=2" class="smt">&nbsp;Vývoj&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=3" class="smt">&nbsp;BCPPX - Prime market&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=4" class="smt">&nbsp;RMS - Easy Click&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=5" class="smt">&nbsp;Podílové fondy&nbsp;&nbsp;</a></p><p><a href="e-portfolio.cgi?menu=6" class="smt">&nbsp;Dluhopisy Fio&nbsp;&nbsp;</a></p></div>
+  </div>
+  <div class="menu-item" style="position: relative"><div><a href="e-ipos.cgi" title=""><img src="pict/ebrmenu-ipo.gif" alt="">&nbsp;Úpisy</a></div></div>
+ </div>
+ <div id="sub-menu"></div>
+</div>
+<div id="main">
+ <div id="main-left"><div id="main-left-in" class="left">
+  <p class="lang-switch"><a style="color:red;font-weight: bold;" href="e-smlouvy.cgi">Nový účet DIP</a></p><br>
+  <p class="lang-switch"><a href="?lng=1">cz</a> <a href="?lng=2">en</a> <a href="?lng=3">sk</a></p><p>&nbsp;</p>
+  <form method="get" action="e-portfolio.cgi"><input type="hidden" name="from_jdi_na" value="1"><input type="hidden" name="menu" value="1"><span>Jdi na CP</span><br>
+   <input type="text" name="jdi_na_cenina" size="10"><input type="hidden" name="jdi_na_mode" size="10" value=""><input type="submit" class="button marg-bottom" value="Zobraz"><br></form>
+  <form><input type="hidden" name="search_all" value="1"><span>Najdi CP</span><br><input type="text" id="Find_Ticker" name="Find_Ticker" size="10" value=""><input type="submit" value="Zobraz" class="button marg-bottom" onclick="return false;"><br></form>
+  
+  <p id="portf_list"><span style="margin-bottom: 2px;"><b>Portfolio:</b></span><br>
+   <img src="pict/arrow_small.gif" width="4" height="5" alt="">&nbsp;<a href="?ID_klient_ucet=1000000000">základní OÚ: 1000000000</a><br>
+   <a href="?ID_klient_ucet=20001">DAX</a><br><a href="?ID_klient_ucet=20002">Nasdaq 100</a><br></p><p>&nbsp;</p>
+ </div></div>
+ <div id="main-right"><div id="main-right-in"><table class="table-in-right"><tbody><tr><td colspan="2" class="td-in-help"><div class="f-left">Trh: Všechny | Obchody - demo123</div></td></tr>
+ <tr><td class="td-in-right">
+  <div id="footer-left">Kurzy a objemy BCPPX jsou zpožděny o 15 minut</div>
+  <br><table id="obchody_full_table" class="data_table"><tbody>
+  <tr class="title_row"><th colspan="13"> Obchody: základní OÚ: 1000000000 (23.11.2026 - 23.12.2026)<div style="float:right">&nbsp;<a href="e-obchody.cgi?export=1"><img border="0" src="pict/export.gif" width="16" height="16" alt="export"></a>&nbsp;</div></th></tr>
+  <tr class="col_row"><th>Datum obchodu</th><th>Směr</th><th>Symbol</th><th>Cena</th><th>Počet</th><th>Měna</th><th>Objem v CZK</th><th>Poplatky v CZK</th><th>Objem v USD</th><th>Poplatky v USD</th><th>Objem v EUR</th><th>Poplatky v EUR</th><th>Text FIO</th></tr>
+  <tr class="e"><td class=" c">18.12.2026 00:00</td><td class=" c">&nbsp;</td><td class=" l"><a href="e-cp.cgi?TICKERID1=1010">BPE5</a></td><td class=" pos r">0,27</td><td class=" pos r">9,00</td><td class=" l">EUR</td><td class=" r">&nbsp;</td><td class=" r">&nbsp;</td><td class=" r">&nbsp;</td><td class=" r">&nbsp;</td><td class=" pos r">2,43</td><td class=" pos r">0,00</td><td class=" l">BPE5 - Dividenda SRN</td></tr>
+  <tr class="o"><td class=" c">15.12.2026 10:14</td><td class=" c"><img src="pict/prevod.gif" width="13" height="12" alt="Převod mezi měnami" title="Převod mezi měnami"></td><td class=" l"><a href="e-cp.cgi?TICKERID1=903">USD</a></td><td class=" pos r">1,0412345</td><td class=" pos r">500,00</td><td class=" l">EUR</td><td class=" r">&nbsp;</td><td class=" r">&nbsp;</td><td class=" pos r">500,00</td><td class=" r">&nbsp;</td><td class=" neg r">-480,20</td><td class=" pos r">0,00</td><td class=" l">Nákup</td></tr>
+  <tr class="e"><td class=" c">02.12.2026 16:31</td><td class=" c"><img src="pict/nakup.gif" width="13" height="12" alt="Nákup" title="Nákup"></td><td class=" l"><a href="e-cp.cgi?TICKERID1=1002">NVDA</a></td><td class=" pos r">131,20</td><td class=" pos r">5</td><td class=" l">USD</td><td class=" r">&nbsp;</td><td class=" r">&nbsp;</td><td class=" neg r">-656,00</td><td class=" pos r">7,95</td><td class=" r">&nbsp;</td><td class=" r">&nbsp;</td><td class=" l">Nákup - 4100000000</td></tr>
+  <tr class="o"><td class=" c">&nbsp;</td><td class=" c">&nbsp;</td><td class=" l sum">Součet</td><td class=" r">&nbsp;</td><td class=" r">&nbsp;</td><td class=" l">&nbsp;</td><td class=" r sum">&nbsp;</td><td class=" r sum">&nbsp;</td><td class=" neg r sum">-156,00</td><td class=" pos r sum">7,95</td><td class=" neg r sum">-477,77</td><td class=" eq r sum">0,00</td><td class=" l">&nbsp;</td></tr>
+ </tbody></table>
+ </td></tr></tbody></table></div></div>
+</div>
+</div>
+<script src="../extension/src/styles.js"></script>
+<script src="../extension/src/parse.js"></script>
+<script src="../extension/src/chart.js"></script>
+<script src="../extension/src/ui.js"></script>
+<script src="../extension/src/app.js"></script>
+</body>
+</html>
